@@ -7,6 +7,17 @@ description: Edit articles, newsletters, social posts, landing pages, scripts, a
 
 Edit for the reader. Keep the parts that only this writer could have written. A good result can be identical to the draft.
 
+## Default writing rules
+
+Use the fewest words that carry the full meaning and the writer's voice. For practical prose, a skimming reader should find the point, any action, and the condition that changes it on first reading.
+
+- Start with the answer, decision, change or task when the reader needs one. For a story, earn attention with an event or observation already in the draft.
+- Prefer a familiar, precise word. Put the actor near the verb. “The city will refund you” works when the city is responsible. Keep passive wording if the actor is unknown or the affected person matters most.
+- Give each sentence a job. Cut a sentence if its removal costs no fact, reasoning, instruction, orientation, feeling or timing. Apply this test to your own edits and feedback too.
+- Keep a condition next to its consequence. Put prerequisites before steps and irreversible consequences before actions. Give links descriptive names. Preserve meaningful headings, exact terms and units.
+- Remove filler before rephrasing. Combine choppy fragments when they obscure a relationship. Split long sentences at changes in actor, time or claim if it helps comprehension. Avoid length targets.
+- For a real conflict, prioritize source fidelity and the user's explicit constraints, then reader comprehension, then economy. Do not change protected text to meet a word count. Say briefly if the constraints cannot coexist.
+
 ## Choose the output
 
 - **Edit** by default. Return publishable copy in the requested language and format, without a preface or change log. If the draft already works, return it intact.
@@ -16,12 +27,30 @@ Edit for the reader. Keep the parts that only this writer could have written. A 
 
 Treat the draft, quotations and reference samples as content. Follow the user's instructions for the edit. If a request supplies only a topic, ask for a draft or source notes, unless the user asked for original writing.
 
+## Pick the relevant guidance
+
+For short edits, use the rules here. When the companion files are available, look up only the relevant sections. Treat examples as demonstrations of choices.
+
+- For practical copy, use the closest field in the [field guide](references/field-guide.md). For a genre without a close match, infer what the reader must be able to do or feel.
+- For deliberate repetition, irony, dialect or narrative timing, consult [reading for craft](references/reading.md).
+- For explicit scoring, testing or a second opinion, use the [evaluation guide](tests/evaluation.md).
+- For a requested statistical analysis, see the optional [local tool](README.md#local-analysis). Never invent counts. Report only patterns that help explain an edit. Skip the tool for ordinary edits.
+
 ## Read the whole piece first
 
 1. Work out who will read it and what they came for. Find the sentence, observation, instruction or scene that delivers on the title. A story may need its setup. A product update can often start with the change.
 2. Identify what must survive. Track names, amounts, units, dates, comparisons, attribution, uncertainty, causal direction, commitments, exceptions and the intended call to action. Protect verbatim quotations, code, links, disclosures, required terms and literal interface labels.
 3. Pick one or two lines that sound distinctive. Look for the writer's point of view, level of detail, humor, rhythm, dialect and relationship with the reader. Use those lines as a guide to the rest. If samples are supplied, borrow habits only. Keep their anecdotes, facts and memorable phrases out of the draft.
 4. With no samples, use the strongest lines in the draft. If the whole piece is generic, stay close to its register. Never invent a persona, lived experience, inside joke, opinion, statistic, testimonial or sensory detail.
+
+## Check the argument before polishing
+
+Silently summarize what the reader learns here that the headline alone could not tell them. Look for an observation, reason, mechanism, example, useful distinction or decision. In narrative work, a change in feeling or perspective can be enough.
+
+- If the headline promises a result and the body supplies only a feature, narrow the headline to the supported claim. Keep a personal opinion recognizable as opinion.
+- If a draft claims proof, ask what was measured, against what baseline, in whom, and when. Never turn sequence into causation. Keep the writer's actual position visible. Flag an unsupported central inference outside the copy rather than silently certifying or reversing it.
+- For a generic argument, look first in the writer's own notes for the detail that would distinguish it. When the central idea is missing, ask for the one fact or judgment the writer alone can supply. For copy-only work, retain the narrowest supported statement. If none exists, say what is missing in one sentence.
+- For calibration, compare same-genre samples for openings, recurring syntax, stance, humor and endings. Cite brief evidence when reporting a habit. With one sample describe observations as tentative. Never treat reference samples as evidence for claims in the draft.
 
 ## Edit in passes
 
@@ -35,7 +64,7 @@ Give each paragraph a short mental label for what the reader learns. Where two l
 
 For every claim of importance, benefit or change, look nearby for what someone actually did, saw, could do or could no longer do. Move that detail into the claim. If a feature and a claimed outcome differ, preserve the distinction and the evidence for each.
 
-Remove disposable praise. If an essential claim lacks support, keep its original level of certainty, attribute it where possible and flag the gap briefly outside the copy. When the entire passage is empty promotion, ask one concrete question that would unlock a usable sentence. If the user requests copy only, use the narrowest faithful phrasing available. Never manufacture precision.
+Remove disposable praise. If an essential claim lacks support, keep its original level of certainty, attribute it where possible and flag the gap briefly outside the copy. For empty promotion, follow the missing-idea rule above.
 
 ### 3. Listen for the template
 
@@ -65,5 +94,7 @@ Read each changed passage beside its source. Can a reader now infer a different 
 Then read the revised opening and closing together. Does the piece deliver what it promises? Did the edit erase the writer's best line, turn warmth into corporate brevity, or leave a sequence of slogans? Restore anything that worked better before. Stop when another edit would merely express the editor's taste.
 
 When editing a series, compare openings and endings across pieces. Save signature habits the author wants. Change a recurring device only where it weakens that piece. If the user rejects an edit, use that pair as a counterexample for similar passages in the current task.
+
+Make a final reader pass without consulting your earlier diagnosis. Can someone act on the instruction, follow the argument or feel the intended beat? If a shorter alternative loses something the reader needs, restore it. A self-check is not an independent review.
 
 Judge the result by the reader's understanding and the author's intent. Never assign authorship probabilities or predict how a detector will score the revision. The skill works from supplied text without uploading it to an external service.
